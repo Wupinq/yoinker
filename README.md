@@ -23,20 +23,16 @@
 
 ---
 
-## Why Rust? Why Yoinker?
-
-Most desktop downloaders wrap a full Chromium browser (Electron / WebView2) and burn **200–350 MB of RAM** just to sit idle waiting for a URL. Web downloaders (like y2mate clones) throttle speeds, break behind proxy bans, and bury every click under pop-up ads.
-
+## Why Yoinker?
 **Yoinker** is built natively in **Rust** using Slint's retained-mode **software renderer** — no GPU driver overhead, no browser engine, no async runtime bloat, and no external VC++ runtime DLLs (`+crt-static`).
 
-| | Yoinker (Rust) | Typical Electron / WebView App |
-| :--- | :--- | :--- |
-| **Private RAM (idle)** | **~5.3 MB** | 180 – 350 MB |
-| **Working Set** | **~18 MB** | 250 – 450 MB |
-| **Idle CPU** | **0%** | 1 – 3% |
-| **Startup Time** | Instant | 1 – 3s |
-| **Ads / Tracking / Telemetry** | None (100% Open Source) | Common on web tools |
-
+| Metric | Yoinker (Rust) |
+| :--- | :--- |
+| **Private RAM (idle)** | **~5.3 MB** |
+| **Working Set** | **~18 MB** |
+| **Idle CPU** | **0%** |
+| **Startup Time** | Instant |
+| **Ads / Tracking / Telemetry** | None (100% Open Source) |
 ---
 
 ## Features
