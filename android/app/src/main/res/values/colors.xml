@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_canvas">#000000</color>
+    <color name="bg_card">#0C0C0E</color>
+    <color name="bg_elevated">#141417</color>
+    <color name="bg_press">#24242A</color>
+    <color name="border_subtle">#1D1D22</color>
+    <color name="border_strong">#2D2D34</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A1A1A6</color>
+    <color name="text_muted">#636366</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="track">#1C1C20</color>
+</resources>
